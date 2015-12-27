@@ -2,7 +2,7 @@ buffer_pool的出现是为了有效复用内存，缓解gc压力。在设计的�
 
 
 ***
-//example
+``//example
 package main
 
 import "fmt"
