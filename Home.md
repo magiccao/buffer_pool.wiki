@@ -2,18 +2,18 @@ buffer_pool的出现是为了有效复用内存，缓解gc压力。在设计的�
 
 
 ***
-``//example
-package main
+<br/>//example
+<br/>package main
 
-import "fmt"
-import "buffer_pool"
+<br/>import "fmt"
+<br/>import "buffer_pool"
 
-func main() {
-    // alloc pool
-    pool := buffer_pool.Get()
+<br>func main() {
+    <br/>// alloc pool
+    <br>pool := buffer_pool.Get()
 
-    // alloc byte slice
-    buf := pool.GetByteSlice(100)
+    <br/>// alloc byte slice
+    <br/>buf := pool.GetByteSlice(100)
     buf[0] = 'a' 
     fmt.Println(b)
 }
