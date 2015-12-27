@@ -3,15 +3,15 @@
 
 ***
 >//example
-package main
-import "fmt"
-import "buffer_pool"
+>package main
+>import "fmt"
+>import "buffer_pool"
 
-func main() {
-    //alloc pool
-    pool := buffer_pool.Get()
-    // alloc byte slice
-    buf := pool.GetByteSlice(100)
-    buf[0] = 'a' 
-    fmt.Println(b)
-}
+>func main() {
+>    //alloc pool
+>    pool := buffer_pool.Get()
+>    // alloc byte slice
+>    buf := pool.GetByteSlice(100)
+>    buf[0] = 'a' 
+>    fmt.Println(b)
+>}
